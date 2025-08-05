@@ -84,6 +84,7 @@ function renderTasks() {
         title: "¿Estás seguro?",
         text: "Esta acción no se puede deshacer.",
         icon: "warning",
+        theme: "dark",
         showCancelButton: true,
         confirmButtonColor: "#3085d6",
         cancelButtonColor: "#d33",
@@ -99,6 +100,7 @@ function renderTasks() {
             title: "Eliminada",
             text: "La tarea fue borrada.",
             icon: "success",
+            theme: "dark",
             timer: 2000,
             showConfirmButton: false,
           });
@@ -138,11 +140,12 @@ taskForm.addEventListener("submit", (e) => {
   renderTasks();
   taskForm.reset();
 
-  // ✅ Alerta de tarea creada
+  //
   Swal.fire({
     title: "Tarea creada",
     text: "¡La tarea fue agregada exitosamente!",
     icon: "success",
+    theme: "dark",
     timer: 2000,
     showConfirmButton: false,
   });
